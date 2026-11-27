@@ -1,7 +1,7 @@
 version: 2.1
 
 orbs:
-  code-infra: https://raw.githubusercontent.com/mui/mui-public/5b06c5cc0d2df4dc0a8dc4ab1fb212a32468a074/.circleci/orbs/code-infra.yml
+  code-infra: https://raw.githubusercontent.com/mui/mui-public/501f4f02faae9a7e6b21c7d5bec5701323adea9a/.circleci/orbs/code-infra.yml
 
 parameters:
   browserstack-force:
